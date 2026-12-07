@@ -1,5 +1,15 @@
 # Changelog
 
+## 58.1.24
+
+### Patch Changes
+
+- Make Android emulator window focusing on macOS error-resilient and skip focusing in non-interactive sessions. ([#55059](https://github.com/expo/expo/pull/55059) by [@kitten](https://github.com/kitten))
+- Replace AppleScript calls when launching and focusing the iOS Simulator and DeviceHub apps with error-resilient `lsappinfo` checks and idempotent `open` calls. ([#55045](https://github.com/expo/expo/pull/55045) by [@kitten](https://github.com/kitten))
+- Read iOS app and Xcode Simulator `Info.plist` files directly instead of spawning `defaults read` for reliability. ([#55053](https://github.com/expo/expo/pull/55053) by [@kitten](https://github.com/kitten))
+- Updated dependencies. ([#55046](https://github.com/expo/expo/pull/55046))
+  - @expo/metro-config@58.0.26
+
 ## 58.1.23
 
 ### Patch Changes
